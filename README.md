@@ -13,7 +13,17 @@ Linux でしか動作確認していないので、他 OS を利用する場合�
 
 ## ファイル構成
 
-TBD
+```text
+.
+├── .env.example
+├── .gitignore
+├── .vscode/
+│   └── mcp.json.example
+├── AGENTS.md
+├── README.md
+├── SKILL.md
+└── kintone_files.py
+```
 
 ## MCP サーバー
 
