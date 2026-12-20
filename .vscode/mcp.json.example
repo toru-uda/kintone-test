@@ -1,0 +1,26 @@
+{
+  "servers": {
+    "kintone": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "KINTONE_BASE_URL",
+        "-e",
+        "KINTONE_USERNAME",
+        "-e",
+        "KINTONE_PASSWORD",
+        "ghcr.io/kintone/mcp-server"
+      ],
+      "env": {
+        "KINTONE_BASE_URL": "https://**********.cybozu.com",
+        "KINTONE_USERNAME": "**********",
+        "KINTONE_PASSWORD": "**********"
+      }
+    }
+  }
+}
+
