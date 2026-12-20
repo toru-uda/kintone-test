@@ -51,3 +51,14 @@ Copilot チャットで以下を入力
 
 - `.env.example` をコピーし、`.env` を作成
 - `.env` の URL や認証情報を書き換え
+
+## 補足
+
+### MCP サーバー
+
+- 本プロジェクトでは MCP サーバーを docker で起動している
+  - npm パッケージを使う場合は Node.js インストールと `mcp.json` 変更が必要
+    - 例）[kintone MCPサーバーを VS Code で使う](https://qiita.com/yukataoka/items/a6c21735ee680760fc5d)
+- 本プロジェクトではユーザー名・パスワードで認証している
+  - API トークンを利用することも可能
+    - [設定-設定オプション一覧](https://github.com/kintone/mcp-server#%E8%A8%AD%E5%AE%9A%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
