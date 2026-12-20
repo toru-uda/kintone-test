@@ -36,7 +36,7 @@ python3 ./kintone_files.py upload "./請求書 001.pdf"
 発行済みのアップロード用 fileKey がある場合は再アップロードせず、標準入力で渡す。以下は同じシェルの変数にキーがある場合の例。
 
 ```bash
-printf '%s\\n' "$file_key" |
+printf '%s\n' "$file_key" |
   python3 ./kintone_files.py attach --app 1 --record 1 --field "請求書"
 ```
 
